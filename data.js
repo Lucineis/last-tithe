@@ -85,17 +85,17 @@ window.MOODS={
 // Add a place's id here once its picture is in img/scenes, like ["olympus"]
 window.SCENES=[];
 window.PLACES=[
-{id:"olympus",x:112,y:52,name:"The High House",who:["zeus"],text:"The palace on top of Olympus. Your room's in the western tower, up three hundred steps, with a window over the clouds. When he's in it there's thunder, so the whole mountain knows. So does his wife."},
-{id:"delphi",x:212,y:128,name:"The House of Light",who:["apollo"],text:"White and gold, on a cliff above Delphi. There are about a hundred mirrors, nine Muses who never stop talking, and one very old laurel tree in a courtyard. He waters it himself."},
-{id:"caucasus",x:338,y:66,name:"The end of the chain",who:["prometheus"],text:"A black cliff with ice on it, right at the top of the Caucasus. There's a circle worn a foot deep in the stone, where he's been walking. Little yellow flowers grow there. Don't ask what waters them."},
-{id:"camp",x:58,y:172,name:"The Red Camp",who:["ares"],text:"Nine hills of tents that smell of horses, smoke and onions. There aren't any skulls. There's washing on a line."},
-{id:"road",x:150,y:194,name:"The road",who:["hermes"],text:"Somewhere between here and wherever's next. One rule: you never stay a second night."},
-{id:"naxos",x:266,y:226,name:"The Long House",who:["dionysus"],text:"A vineyard on Naxos that somebody's been building while drunk. The party started three thousand years ago. You can hear it before you can see it."},
-{id:"lemnos",x:352,y:204,name:"The Under-Forge",who:["hephaestus"],text:"Inside a volcano on Lemnos. It's hot and loud, and everything in it is beautiful, down to the coal scuttle. Mind the stairs. There's a hollow worn in each one, always on the left."},
-{id:"salt",x:318,y:300,name:"The Salt Court",who:["poseidon"],text:"A drowned palace with a kraken called Pip and four thousand silent servants. They've never said a word to him. He's never asked them to."},
-{id:"below",x:104,y:334,name:"The House Below",who:["hades"],text:"Nine gates down, and he locks every one of them behind you. The table's fifty feet long and laid for two. There's a second throne under a dust sheet."},
-{id:"poppies",x:226,y:366,name:"The end of the world",who:["thanatos"],text:"A stone house in a field of poppies, with nothing behind it but the dark. He lives there with his brother, Sleep. There are chalk lines on the kitchen floor."},
-{id:"pit",x:200,y:462,name:"The pit",who:["kronos"],text:"It's nine days' fall. There's a field of black wheat at the bottom, and a table with a lamp on it, and a chair that's just your size."}];
+{id:"olympus",x:76,y:37,name:"The High House",who:["zeus"],text:"The palace on top of Olympus. Your room's in the western tower, up three hundred steps, with a window over the clouds. When he's in it there's thunder, so the whole mountain knows. So does his wife."},
+{id:"delphi",x:238,y:48,name:"The House of Light",who:["apollo"],text:"White and gold, on a cliff above Delphi. There are about a hundred mirrors, nine Muses who never stop talking, and one very old laurel tree in a courtyard. He waters it himself."},
+{id:"caucasus",x:355,y:68,name:"The end of the chain",who:["prometheus"],text:"A black cliff with ice on it, right at the top of the Caucasus. There's a circle worn a foot deep in the stone, where he's been walking. Little yellow flowers grow there. Don't ask what waters them."},
+{id:"camp",x:41,y:157,name:"The Red Camp",who:["ares"],text:"Nine hills of tents that smell of horses, smoke and onions. There aren't any skulls. There's washing on a line."},
+{id:"road",x:157,y:176,name:"The road",who:["hermes"],text:"Somewhere between here and wherever's next. One rule: you never stay a second night."},
+{id:"naxos",x:245,y:153,name:"The Long House",who:["dionysus"],text:"A vineyard on Naxos that somebody's been building while drunk. The party started three thousand years ago. You can hear it before you can see it."},
+{id:"lemnos",x:363,y:162,name:"The Under-Forge",who:["hephaestus"],text:"Inside a volcano on Lemnos. It's hot and loud, and everything in it is beautiful, down to the coal scuttle. Mind the stairs. There's a hollow worn in each one, always on the left."},
+{id:"salt",x:282,y:249,name:"The Salt Court",who:["poseidon"],text:"A drowned palace with a kraken called Pip and four thousand silent servants. They've never said a word to him. He's never asked them to."},
+{id:"below",x:107,y:333,name:"The House Below",who:["hades"],text:"Nine gates down, and he locks every one of them behind you. The table's fifty feet long and laid for two. There's a second throne under a dust sheet."},
+{id:"poppies",x:287,y:348,name:"The end of the world",who:["thanatos"],text:"A stone house in a field of poppies, with nothing behind it but the dark. He lives there with his brother, Sleep. There are chalk lines on the kitchen floor."},
+{id:"pit",x:206,y:483,name:"The pit",who:["kronos"],text:"It's nine days' fall. There's a field of black wheat at the bottom, and a table with a lamp on it, and a chair that's just your size."}];
 window.LETTERS=[
 {id:"zeus",q:"What's in the cup?",a:"Ambrosia. It'll save your life, and it'll burn away everyone you've ever loved, him included. He knows. He's planning to introduce himself in the morning."},
 {id:"hades",q:"Why is there wax on his sleeves?",a:"Every life is a candle, and yours is nearly out. He's been shaving pieces off his own to feed it. In the end he just picks up the whole thing and tips it over yours."},

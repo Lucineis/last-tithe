@@ -147,3 +147,7 @@ dialog::backdrop{background:#060812d9}
 
 /* keep pictures in a row level, whatever length the words under them are */
 .picks{align-items:start}@media(min-width:760px){.picks .pick:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - .8rem)}}
+
+/* painted map */
+#mapsvg{box-shadow:0 0 0 3px #1d2442,0 0 0 6px #c99a3c,0 16px 40px #0007}
+.pin .c{filter:drop-shadow(0 1px 3px #000)}
