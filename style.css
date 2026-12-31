@@ -156,3 +156,18 @@ dialog::backdrop{background:#060812d9}
 .tobar>img{flex:none;width:auto;height:124px;margin:0 0 -1px;border:0;border-radius:0;box-shadow:none;background:none;filter:drop-shadow(0 3px 5px #0007);transition:transform .25s}.tobar:hover>img{transform:rotate(-5deg) translateY(-4px)}
 /* tapping fast is just tapping: no double-tap zoom on phones (pinching still works) */
 html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
+
+
+/* === nights only: no white sections, easy on the eyes in a dark room === */
+.marble{background:radial-gradient(60rem 34rem at 50% 0,#2a3560,transparent 75%),#151b35;color:var(--marble)}
+dl>div{border-top-color:#ffffff2e}dt{color:#f3a9b4}
+.rose{background:radial-gradient(50rem 30rem at 50% 0,#6a2742,transparent 75%),#431629;color:#fbe4e8}
+.frame,.goose .pic{border-color:#c99a3c}
+.god::before,.god::after{background:repeating-linear-gradient(90deg,#8a93b5 0 2px,#4b5478 2px 3.330px)}
+.plate{background:#1d2442;color:#fbe9c4;box-shadow:inset 0 4px #465080,inset 0 -4px #11162c}.plate span{color:#c3c8da}.plate i{color:var(--gold)}
+.steps i{background:linear-gradient(#6d779c 3px,#39426a 3px);border-bottom-color:#1a2040}
+.year{color:var(--marble);background:linear-gradient(#6a4614,#5c2e1c 22%,#27325f 42%,#5a2440 60%,#574214 78%,#151b35)}.year h3{color:#ffe2a2}#vein{stroke:#f0bd55}
+.blue{background:radial-gradient(60rem 34rem at 50% 0,#2a4684,transparent 75%),#182a58}
+.frost{background:radial-gradient(60rem 34rem at 50% 0,#2b3a66,transparent 75%),#131a33;color:var(--marble)}
+.letter{background:#2a3156;color:#f6eedb;box-shadow:0 0 0 1px #c99a3c77,0 10px 26px #0006}.letter small{color:#d8c794}.letter svg{color:#d8394b}
+.close{background:var(--gold)}
