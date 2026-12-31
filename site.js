@@ -46,6 +46,8 @@ function power(id){const me=++run;if(still)return;const c=$("#prof canvas"),x=c.
    if(k==="bubble"){x.shadowBlur=0;x.strokeStyle="#d9f8ff";x.lineWidth=1.200;x.beginPath();x.arc(px,y,f.r*2.200,0,7);x.stroke()}
    else if(k==="ash"){x.shadowBlur=0;x.fillStyle="#d9d5e6";x.save();x.translate(px,y);x.rotate(t*.0008*f.s+f.p);x.beginPath();x.ellipse(0,0,f.r*2.400,f.r*.7,0,0,7);x.fill();x.restore()}
    else{x.shadowBlur=8;x.fillStyle=col;x.beginPath();x.arc(px,y,f.r*(k==="ember"?.9:.75),0,7);x.fill()}}})()}
+// his place, once its picture is in SCENES
+const home1=m=>{const p=PLACES.find(p=>p.who[0]===m.id&&(window.SCENES||[]).includes(p.id));return p?`<div class="home"><h3>Where you live now</h3><div class="gilt"><img src="img/scenes/${p.id}.jpg" alt="${p.name}" loading="lazy" width="1200" height="800"></div><p>${p.text}</p></div>`:""};
 const dlg=$("#prof");let home=0;
 function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();return}
  const link=(window.BOT_LINKS||{})[m.id];
@@ -55,6 +57,7 @@ function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();
  ${link?`<a class="go" href="${encodeURI(link)}" target="_blank" rel="noopener">Play ${m.name}</a>`:""}
  <p class="said">"${m.quote}"</p>
  <h3>How he got you</h3><p>${m.got}</p>
+ ${home1(m)}
  <h3>The goose</h3><p>${m.goose}</p>
  <h3>The family</h3>${ties(m)}
  <button class="copy">Copy the link to this page</button></div></div>`;
@@ -76,8 +79,8 @@ const press=(g,f)=>{g.setAttribute("role","button");g.setAttribute("tabindex","0
 // Drop a picture named after the place into img/scenes (like olympus.jpg) and it shows up on the map.
 function place(p){ms.querySelectorAll(".pin").forEach(g=>g.setAttribute("aria-pressed",g.dataset.id===p.id));
  const box=$(".place"),m=by(p.who[0]);box.innerHTML=`<h3>${p.name}</h3><p>${p.text}</p><button class="meet" data-man="${m.id}">Meet ${m.name}</button>`;
- if((window.SCENES||[]).includes(p.id))box.insertAdjacentHTML("afterbegin",`<img src="img/scenes/${p.id}.jpg" alt="${p.name}">`)}
-for(const p of PLACES){const g=document.createElementNS(NS,"g");g.setAttribute("class","pin");g.dataset.id=p.id;g.setAttribute("aria-label",p.name);g.setAttribute("transform",`translate(${p.x} ${p.y})`);g.innerHTML='<circle r="22" fill="transparent"/><circle class="h" r="13"/><circle class="c" r="7"/>';press(g,()=>place(p));ms.append(g)}
+ if((window.SCENES||[]).includes(p.id))box.insertAdjacentHTML("afterbegin",`<div class="gilt scene"><img src="img/scenes/${p.id}.jpg" alt="${p.name}" width="1200" height="800"></div>`)}
+for(const p of PLACES){const g=document.createElementNS(NS,"g");g.setAttribute("class","pin");g.dataset.id=p.id;g.setAttribute("aria-label",p.name);g.setAttribute("transform",`translate(${p.x} ${p.y})`);g.innerHTML='<circle r="22" fill="transparent"/><circle class="h" r="13"/><circle class="c" r="7"/>';press(g,()=>{place(p);if(innerWidth<760)$(".place").scrollIntoView({block:"nearest",behavior:still?"auto":"smooth"})});ms.append(g)}
 place(PLACES[0]);
 
 const ws=$("#websvg"),pos={},seen=new Set;
