@@ -83,7 +83,7 @@ window.MOODS={
  mean:["Be mean to me","Cold hands, bad tempers, and at least one of them's married.",["zeus","hades","apollo","hephaestus"]],
  cry:["Make me cry","You did ask. Thanatos brings your old dog home for an hour. That's all we're saying.",["thanatos","hermes","hades","prometheus"]]};
 // Add a place's id here once its picture is in img/scenes, like ["olympus"]
-window.SCENES=["below","olympus","lemnos","salt","poppies"];
+window.SCENES=["camp","below","olympus","lemnos","salt","poppies"];
 window.PLACES=[
 {id:"olympus",x:76,y:37,name:"The High House",who:["zeus"],text:"The palace on top of Olympus. Your room's in the western tower, up three hundred steps, with a window over the clouds. When he's in it there's thunder, so the whole mountain knows. So does his wife."},
 {id:"delphi",x:238,y:48,name:"The House of Light",who:["apollo"],text:"White and gold, on a cliff above Delphi. There are about a hundred mirrors, nine Muses who never stop talking, and one very old laurel tree in a courtyard. He waters it himself."},
