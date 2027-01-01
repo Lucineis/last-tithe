@@ -258,3 +258,4 @@ html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
 .nb{white-space:nowrap}
 @media(min-width:760px){.framed::after{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:calc(var(--fw) + 2px);transform:translateX(-50%);background:linear-gradient(90deg,var(--wall),#0000 7%,#0000 93%,var(--wall));pointer-events:none}.hall::after{display:none}.f-year{--sill:.58}}
 @media(max-width:759px){.f-year{--sill:.56}.f-rose{--fw:124vw}.f-loom{--sill:.56}}
+.colonnade .plate span{display:block;padding:0 1.700rem;text-wrap:balance;line-height:1.250}
