@@ -127,6 +127,11 @@ dt{font:400 1.700rem/1.1 var(--d);color:#ffdf9a}dd{margin-top:.35rem}
 .ties{margin-top:.7rem}.ties li{padding:.6rem 0;border-top:1px solid #e0b04f55}
 .ties button,.also button{font-weight:700;color:#f5c764}.also{margin-top:.6rem}
 
+/* the two ladies */
+.lady{margin:2.600rem auto 0;max-width:44rem;text-align:center}.lady .arch{width:min(74vw,18rem)}.lady .arch img{aspect-ratio:3/4;object-position:50% 0}
+.lady h3,.tally{font-size:2.200rem;color:#ffdf9a}.lady h3{margin-top:1.200rem}.goose .lady p,.lady p{margin:.5rem auto 0;max-width:30rem}.tally{margin-top:2.800rem}.tally+.bites{margin-top:1.200rem}
+#letters .post{margin-top:3rem}
+@media(min-width:760px){.lady{display:grid;grid-template-columns:16rem 1fr;gap:2.200rem;align-items:center;text-align:left}.lady .arch{width:100%}.lady h3{margin-top:0}.goose .lady p,.lady p{margin-inline:0}}
 .frost{background:radial-gradient(80% 30rem at 50% 0,#4a69a888,#0000),linear-gradient(#1d3060cc,#0e1636e6)}
 .post{display:grid;gap:1.500rem;margin-top:2.400rem}
 .letter{position:relative;display:block;width:100%;color:var(--cream);padding:1.700rem 6.200rem 1.700rem 1.700rem;background:linear-gradient(172deg,#0000 58%,#f0ca7420 58.300%,#0000 74%),linear-gradient(188deg,#0000 58%,#f0ca7418 58.300%,#0000 74%),radial-gradient(120% 140% at 30% 20%,#33406f,#1d2650 75%,#141b3d);box-shadow:0 0 0 1px #c0903c,inset 0 0 0 6px #1a2248,inset 0 0 0 7px #c0903c,0 10px 24px #0009;transition:transform .2s}
