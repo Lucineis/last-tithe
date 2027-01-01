@@ -189,3 +189,72 @@ dialog::backdrop{background:#060812d9}
 .tobar>img{flex:none;width:auto;height:124px;margin:0 0 -1px;border:0;border-radius:0;box-shadow:none;background:none;filter:drop-shadow(0 3px 5px #0007);transition:transform .25s}.tobar:hover>img{transform:rotate(-5deg) translateY(-4px)}
 /* tapping fast is just tapping: no double-tap zoom on phones (pinching still works) */
 html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
+
+/* === painted walls. Each one is a top, a middle that repeats, and a bottom (img/frames) === */
+:root{--fw:114vw;--key2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='1' y2='1'%3E%3Cstop stop-color='%23fff0b8'/%3E%3Cstop offset='.3' stop-color='%23c8923a'/%3E%3Cstop offset='.55' stop-color='%23ffe29a'/%3E%3Cstop offset='.8' stop-color='%2396621d'/%3E%3Cstop offset='1' stop-color='%23f3cd78'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill='none' stroke='url(%23g)'%3E%3Cpath stroke-width='2.6' d='M44 6H76M44 114H76M6 44V76M114 44V76'/%3E%3Cpath stroke-width='1.3' d='M44 13H76M44 107H76M13 44V76M107 44V76'/%3E%3Cpath stroke-width='2.6' d='M44 6H6V44'/%3E%3Cpath stroke-width='2.2' d='M44 13H13V44M13 32H32V13M20 25V20H25'/%3E%3Cg transform='translate(120 0) scale(-1 1)'%3E%3Cpath stroke-width='2.6' d='M44 6H6V44'/%3E%3Cpath stroke-width='2.2' d='M44 13H13V44M13 32H32V13M20 25V20H25'/%3E%3C/g%3E%3Cg transform='translate(0 120) scale(1 -1)'%3E%3Cpath stroke-width='2.6' d='M44 6H6V44'/%3E%3Cpath stroke-width='2.2' d='M44 13H13V44M13 32H32V13M20 25V20H25'/%3E%3C/g%3E%3Cg transform='translate(120 120) scale(-1 -1)'%3E%3Cpath stroke-width='2.6' d='M44 6H6V44'/%3E%3Cpath stroke-width='2.2' d='M44 13H13V44M13 32H32V13M20 25V20H25'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.f-rose{--f1:url(img/frames/rose-top.webp);--f2:url(img/frames/rose-mid.webp);--f3:url(img/frames/rose-bot.webp);--wall:#1f0c0e;--t:0.501;--m:0.562;--b:0.940;--open:0.24;--sill:0.38}
+.f-year{--f1:url(img/frames/year-top.webp);--f2:url(img/frames/year-mid.webp);--f3:url(img/frames/year-bot.webp);--wall:#110e0f;--t:0.610;--m:0.346;--b:0.837;--open:0.3;--sill:0.44}
+.f-velvet{--f1:url(img/frames/velvet-top.webp);--f2:url(img/frames/velvet-mid.webp);--f3:url(img/frames/velvet-bot.webp);--wall:#0d0e16;--t:0.651;--m:0.522;--b:0.938;--open:0.35;--sill:0.52}
+.f-loom{--f1:url(img/frames/loom-top.webp);--f2:url(img/frames/loom-mid.webp);--f3:url(img/frames/loom-bot.webp);--wall:#161821;--t:0.614;--m:0.362;--b:0.982;--open:0.33;--sill:0.44}
+.f-apollo{--f1:url(img/frames/apollo-top.webp);--f2:url(img/frames/apollo-mid.webp);--f3:url(img/frames/apollo-bot.webp);--wall:#130c09;--t:0.653;--m:0.490;--b:0.789;--open:0.29;--sill:0.53}
+.f-dionysus{--f1:url(img/frames/dionysus-top.webp);--f2:url(img/frames/dionysus-mid.webp);--f3:url(img/frames/dionysus-bot.webp);--wall:#210e13;--t:0.595;--m:0.564;--b:0.853;--open:0.33;--sill:0.54}
+.f-kronos{--f1:url(img/frames/kronos-top.webp);--f2:url(img/frames/kronos-mid.webp);--f3:url(img/frames/kronos-bot.webp);--wall:#1a110d;--t:0.476;--m:0.245;--b:1.116;--open:0.29;--sill:0.54}
+.f-marble{--f1:url(img/frames/marble-top.webp);--f2:url(img/frames/marble-mid.webp);--f3:url(img/frames/marble-bot.webp);--wall:#0b0e16;--t:0.514;--m:0.564;--b:1.085;--open:0.38;--sill:0.38}
+.f-hephaestus{--f1:url(img/frames/hephaestus-top.webp);--f2:url(img/frames/hephaestus-mid.webp);--f3:url(img/frames/hephaestus-bot.webp);--wall:#150e0d;--t:0.610;--m:0.520;--b:0.828;--open:0.32;--sill:0.36}
+.f-thanatos{--f1:url(img/frames/thanatos-top.webp);--f2:url(img/frames/thanatos-mid.webp);--f3:url(img/frames/thanatos-bot.webp);--wall:#0d1018;--t:0.683;--m:0.530;--b:0.761;--open:0.31;--sill:0.42}
+.f-prometheus{--f1:url(img/frames/prometheus-top.webp);--f2:url(img/frames/prometheus-mid.webp);--f3:url(img/frames/prometheus-bot.webp);--wall:#13161c;--t:0.462;--m:0.500;--b:1.126;--open:0.3;--sill:0.45}
+.f-hermes{--f1:url(img/frames/hermes-top.webp);--f2:url(img/frames/hermes-mid.webp);--f3:url(img/frames/hermes-bot.webp);--wall:#1f1113;--t:0.635;--m:0.522;--b:0.959;--open:0.34;--sill:0.52}
+.f-zeus{--f1:url(img/frames/zeus-top.webp);--f2:url(img/frames/zeus-mid.webp);--f3:url(img/frames/zeus-bot.webp);--wall:#0f1014;--t:0.485;--m:0.566;--b:0.955;--open:0.3;--sill:0.4}
+.f-hades{--f1:url(img/frames/hades-top.webp);--f2:url(img/frames/hades-mid.webp);--f3:url(img/frames/hades-bot.webp);--wall:#100e0e;--t:0.571;--m:0.281;--b:0.858;--open:0.31;--sill:0.44}
+.f-ares{--f1:url(img/frames/ares-top.webp);--f2:url(img/frames/ares-mid.webp);--f3:url(img/frames/ares-bot.webp);--wall:#140606;--t:0.949;--m:0.166;--b:0.673;--open:0.26;--sill:0.56}
+.f-poseidon{--f1:url(img/frames/poseidon-top.webp);--f2:url(img/frames/poseidon-mid.webp);--f3:url(img/frames/poseidon-bot.webp);--wall:#07191a;--t:0.471;--m:0.682;--b:1.138;--open:0.29;--sill:0.52}
+.framed.framed{position:relative;isolation:isolate;overflow:hidden;min-height:calc(var(--fw)*(var(--t) + var(--m) + var(--b)) - 2px);background:var(--f1) 50% 0/var(--fw) auto no-repeat,var(--f3) 50% 100%/var(--fw) auto no-repeat,var(--wall);padding:calc(var(--fw)*var(--open)) 0 calc(var(--fw)*var(--sill))}
+.framed::before{content:"";position:absolute;z-index:-1;inset:calc(var(--fw)*var(--t) - 1px) 0 calc(var(--fw)*var(--b) - 1px);background:var(--f2) 50% 0/var(--fw) auto no-repeat round}
+.framed>.wrap{width:min(100% - 6.200rem,44rem)}
+.framed .wrap h2{font-size:clamp(2.150rem,9vw,4rem)}
+.framed p{text-shadow:0 0 3px #05070f,0 0 9px #05070f}
+.framed .orn{width:min(15rem,88%)}
+/* gold panels with a Greek key in each corner */
+.four>div,.place,.webtext,.said{border:34px solid transparent;border-image:var(--key2) 44/34px;background:linear-gradient(#0a0e24d9,#0a0e24d9) padding-box;background-clip:border-box;box-shadow:none;padding:0}
+.four>div{padding:.6rem 0 0}.four>div:nth-child(n){background-position:0 0}.four .coin{top:-4.100rem}.four{gap:2.400rem 1rem;margin-top:4rem}
+.place,.webtext{padding:.1rem 0 .3rem}.place{background:#0a0e24e6}
+.said{margin-inline:-.9rem;padding:0;background:#0006;font-size:1.320rem}
+/* buttons, all one family */
+.meet,.go,.copy,.close,.mood button{border:0;border-radius:3px;font:400 1.180rem/1.150 var(--d);text-align:center;padding:.8rem 1.400rem .75rem;background:var(--leaf);color:#2a1804;text-shadow:0 1px #fff3;box-shadow:inset 0 0 0 1px #fff6,0 0 0 3px #0a0e22,0 0 0 4px #e0b04f,0 8px 18px #000a;transition:filter .2s,transform .2s}
+.meet:hover,.go:hover,.copy:hover,.close:hover,.mood button:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.mood button,.copy{background:linear-gradient(#1b2450,#0c1230);color:#fbe7b6;text-shadow:none;box-shadow:inset 0 0 0 1px #e0b04f66,0 0 0 3px #0a0e22,0 0 0 4px #c8923a,0 8px 18px #000a}
+.mood{gap:1rem}.mood button[aria-pressed=true]{background:var(--leaf);color:#2a1804;box-shadow:inset 0 0 0 1px #fff6,0 0 0 3px #0a0e22,0 0 0 4px #e0b04f,0 0 24px #f0ca7466}
+.meet{margin:1.300rem 0 .3rem}.go{font-size:1.400rem;display:block}
+/* sections, now that they have walls */
+.rose .arch{width:100%}.you{max-width:58rem}
+.year .thread{padding-left:4.100rem;margin-top:2rem}.year .thread svg:not(.ic){width:3.200rem}.year .thread .coin{width:3.200rem;height:3.200rem;left:-4.100rem}.year h3{font-size:1.950rem}.year li{padding-bottom:2.300rem}
+.framed .goose{text-align:center}.goose .pic{width:min(100%,16rem)}.framed .goose{grid-template-columns:1fr;gap:1.600rem}
+.bites li{grid-template-columns:3.400rem 1fr}.bites img{width:3.400rem;height:3.400rem}
+.framed .lady{margin-top:2.200rem}.framed .lady .arch{width:min(100%,16rem)}
+#websvg{width:calc(100% + 3.200rem);max-width:40rem;margin-left:-1.600rem;background:none}.node text{font-size:30px}
+.framed .webbox,.framed .picks{grid-template-columns:1fr}
+.letter{padding:1.300rem 4.900rem 1.300rem 1.300rem;background:linear-gradient(172deg,#0000 58%,#f0ca7420 58.300%,#0000 74%),linear-gradient(188deg,#0000 58%,#f0ca7418 58.300%,#0000 74%),linear-gradient(#283463,#141b3d)}.letter svg{right:.9rem;width:3.400rem;margin-top:-1.700rem}.letter h3{font-size:1.400rem}.letter[aria-expanded=true]{padding-right:1.300rem}
+.framed .post{grid-template-columns:1fr;gap:1.300rem}
+/* a god's own page: his wall, his color */
+.info{container-type:inline-size;padding:0}.hall{--fw:112cqw}.hall .in{width:min(100% - 6.300rem,30rem);margin:auto;text-align:center}
+.hall .coin{width:4.600rem;height:4.600rem;margin:0 auto 1rem}.hall .coin .ic{width:2.500rem;height:2.500rem}
+.hall h2{font-size:clamp(2.500rem,12.500cqw,4.200rem);padding-bottom:.08em}.hall h3{font-size:1.850rem;color:color-mix(in srgb,var(--c) 72%,#fff3d0)}
+.hall h2+p{color:color-mix(in srgb,var(--c) 45%,#f3ecdc)}.hall .gk{text-align:center}.hall .ties{text-align:center}.hall .ties button{color:color-mix(in srgb,var(--c) 75%,#fff3d0)}.hall .hook{font-size:1.550rem;color:#fff0d2}
+.hall .ties li{border-color:color-mix(in srgb,var(--c) 40%,#0000)}
+@media(max-width:360px){.framed>.wrap{width:calc(100% - 5rem)}.hall .in{width:calc(100% - 5rem)}}
+@media(min-width:760px){
+ :root{--fw:62rem}.framed>.wrap{width:min(100% - 12rem,44rem)}
+ .framed.framed{box-shadow:inset 0 0 0 100vmax #0000}
+ .four{grid-template-columns:1fr 1fr!important}.framed .you{grid-template-columns:1fr;max-width:34rem}.rose .arch,.f-rose .arch{width:23rem}
+ .framed .lady{display:grid;grid-template-columns:14rem 1fr}.framed .lady .arch{width:100%}
+ #websvg{width:100%;margin:auto}.framed .post{grid-template-columns:1fr 1fr}.framed .picks{grid-template-columns:1fr 1fr}
+ .info{padding:0}.hall .coin{margin-top:0}
+}
+/* the temple, by the same low light */
+.colonnade{background:linear-gradient(#070b1f94,#070b1f94),url(img/tex/marble.webp) 0 0/760px}.god::before,.god::after,.steps i{filter:brightness(.68)}.roof>path{filter:brightness(.8)}
+.hall.f-thanatos,.hall.f-hermes{--fw:128cqw}.hall.f-prometheus{--fw:122cqw}.hall.f-zeus,.hall.f-dionysus{--fw:116cqw}
+.hall .coin,.hall .copy{background:radial-gradient(circle at 38% 20%,color-mix(in srgb,var(--c) 30%,var(--wall)),var(--wall) 78%)}
+.close{background:#0a0e22e0;color:#fbe7b6;text-shadow:none;box-shadow:inset 0 0 0 1px #e0b04f66,0 0 0 1px #c8923a,0 4px 14px #000a;padding:.55rem 1.100rem .5rem;font-size:1.080rem}
+.nb{white-space:nowrap}
+@media(min-width:760px){.framed::after{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:calc(var(--fw) + 2px);transform:translateX(-50%);background:linear-gradient(90deg,var(--wall),#0000 7%,#0000 93%,var(--wall));pointer-events:none}.hall::after{display:none}.f-year{--sill:.58}}
+@media(max-width:759px){.f-year{--sill:.56}.f-rose{--fw:124vw}.f-loom{--sill:.56}}

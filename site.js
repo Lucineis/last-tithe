@@ -51,7 +51,7 @@ const home1=m=>{const p=PLACES.find(p=>p.who[0]===m.id&&(window.SCENES||[]).incl
 const dlg=$("#prof");let home=0;
 function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();return}
  const link=(window.BOT_LINKS||{})[m.id];
- dlg.style.setProperty("--c",TINT[m.id]);dlg.innerHTML=`<div class="bar"><button class="close">Close</button></div><div class="prof"><div class="pic"><img src="img/men/${m.id}.jpg" alt="${m.name}"><canvas aria-hidden="true"></canvas></div><div class="info"><span class="coin">${ic(m.id)}</span>
+ dlg.style.setProperty("--c",TINT[m.id]);dlg.innerHTML=`<div class="bar"><button class="close">Close</button></div><div class="prof"><div class="pic"><img src="img/men/${m.id}.jpg" alt="${m.name}"><canvas aria-hidden="true"></canvas></div><div class="info"><div class="hall framed f-${m.id}"><div class="in"><span class="coin">${ic(m.id)}</span>
  <p class="gk" lang="el">${m.gk}</p><h2 id="pname" tabindex="-1" autofocus>${m.name}</h2><p>${m.title}. Looks ${m.looks}. Isn't.</p><p class="hook">${m.hook}</p><p class="about">${m.about}</p>
  ${m.last?'<p class="warn">Play him last. The whole family turns up at the end of his.</p>':""}
  ${link?`<a class="go" href="${encodeURI(link)}" target="_blank" rel="noopener">Play ${m.name}</a>`:""}
@@ -60,7 +60,7 @@ function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();
  ${home1(m)}
  <h3>The goose</h3><p>${m.goose}</p>
  <h3>The family</h3>${ties(m)}
- <button class="copy">Copy the link to this page</button></div></div>`;
+ <button class="copy">Copy the link to this page</button></div></div></div></div>`;
  if(!dlg.open){home=scrollY;dlg.showModal()}dlg.scrollTop=0;power(m.id);document.title=m.name+" | The Last Tithe"}
 dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest(".close"))dlg.close();
  const c=e.target.closest(".copy");if(c){const u=location.href;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>c.textContent="Link copied",()=>prompt("Copy this link:",u))}});
@@ -93,7 +93,7 @@ for(const m of MEN){const g=document.createElementNS(NS,"g"),[x,y]=pos[m.id];g.s
 function web(m){ws.querySelectorAll(".tie").forEach(l=>l.classList.toggle("on",l.dataset.k.split(",").includes(m.id)));
  ws.querySelectorAll(".node").forEach(g=>{g.classList.toggle("on",g.dataset.id===m.id);g.classList.toggle("dim",g.dataset.id!==m.id&&!linked(m.id,g.dataset.id))});
  const back=MEN.filter(o=>o.ties[m.id]&&!m.ties[o.id]);
- $(".webtext").innerHTML=`<h3>${m.name}</h3>${ties(m)}${back.length?`<p class="also">Also mixed up with ${back.map(o=>`<button data-man="${o.id}">${o.name}</button>`).join(", ")}.</p>`:""}`}
+ $(".webtext").innerHTML=`<h3>${m.name}</h3>${ties(m)}${back.length?`<p class="also">Also mixed up with ${back.map(o=>`<span class="nb"><button data-man="${o.id}">${o.name}</button>`).join(",</span> ")}.</span></p>`:""}`}
 web(MEN[0]);
 
 $(".post").innerHTML=LETTERS.map(l=>`<button class="letter" aria-expanded="false"><small>To ${by(l.id).name}</small><h3>${l.q}</h3><p class="truth">${l.a}</p><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M32 3c8 0 10 5 16 7s11 5 11 13-1 9 1 15-4 12-10 15-10 8-18 8-11-4-17-6S4 47 4 39s3-9 1-16S11 11 18 9s7-6 14-6z"/><circle cx="32" cy="32" r="18" fill="none" stroke="#7d1220" stroke-width="2.500"/><path d="M35 18L23 34h8l-3 13 13-17h-8z" fill="#7d1220"/></svg></button>`).join("");
