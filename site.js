@@ -55,6 +55,7 @@ function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();
  <p class="gk" lang="el">${m.gk}</p><h2 id="pname" tabindex="-1" autofocus>${m.name}</h2><p>${m.title}. Looks ${m.looks}. Isn't.</p><p class="hook">${m.hook}</p><p class="about">${m.about}</p>
  ${m.last?'<p class="warn">Play him last. The whole family turns up at the end of his.</p>':""}
  ${link?`<a class="go" href="${encodeURI(link)}" target="_blank" rel="noopener">Play ${m.name}</a>`:""}
+ <video class="mban" ${matchMedia("(prefers-reduced-motion:reduce)").matches?"":"autoplay"} muted loop playsinline preload="metadata" src="img/banners/${m.id}.mp4?v=2" poster="img/banners/${m.id}.jpg?v=2" aria-hidden="true"></video>
  <p class="said">"${m.quote}"</p>
  <h3>How he got you</h3><p>${m.got}</p>
  ${home1(m)}

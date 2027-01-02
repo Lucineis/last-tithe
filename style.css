@@ -280,3 +280,5 @@ html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
 .f-ares{--f1:url(img/frames/ares-top-xl.webp);--f2:url(img/frames/ares-mid-xl.webp);--f3:url(img/frames/ares-bot-xl.webp)}
 .f-poseidon{--f1:url(img/frames/poseidon-top-xl.webp);--f2:url(img/frames/poseidon-mid-xl.webp);--f3:url(img/frames/poseidon-bot-xl.webp)}
 }
+/* each man's own banner on his page */
+dialog .mban{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;margin:1.8rem auto;box-shadow:0 12px 32px #000a}
