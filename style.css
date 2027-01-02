@@ -260,3 +260,23 @@ html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
 @media(max-width:759px){.f-year{--sill:.56}.f-rose{--fw:124vw}.f-loom{--sill:.56}}
 .colonnade .plate span{display:block;padding:0 1.700rem;text-wrap:balance;line-height:1.250}
 .colonnade .god{display:flex;flex-direction:column}.colonnade .plate{flex:1}
+
+/* crisp painted walls for big screens, phones keep the small ones */
+@media(min-width:1000px){
+.f-rose{--f1:url(img/frames/rose-top-xl.webp);--f2:url(img/frames/rose-mid-xl.webp);--f3:url(img/frames/rose-bot-xl.webp)}
+.f-year{--f1:url(img/frames/year-top-xl.webp);--f2:url(img/frames/year-mid-xl.webp);--f3:url(img/frames/year-bot-xl.webp)}
+.f-velvet{--f1:url(img/frames/velvet-top-xl.webp);--f2:url(img/frames/velvet-mid-xl.webp);--f3:url(img/frames/velvet-bot-xl.webp)}
+.f-loom{--f1:url(img/frames/loom-top-xl.webp);--f2:url(img/frames/loom-mid-xl.webp);--f3:url(img/frames/loom-bot-xl.webp)}
+.f-apollo{--f1:url(img/frames/apollo-top-xl.webp);--f2:url(img/frames/apollo-mid-xl.webp);--f3:url(img/frames/apollo-bot-xl.webp)}
+.f-dionysus{--f1:url(img/frames/dionysus-top-xl.webp);--f2:url(img/frames/dionysus-mid-xl.webp);--f3:url(img/frames/dionysus-bot-xl.webp)}
+.f-kronos{--f1:url(img/frames/kronos-top-xl.webp);--f2:url(img/frames/kronos-mid-xl.webp);--f3:url(img/frames/kronos-bot-xl.webp)}
+.f-marble{--f1:url(img/frames/marble-top-xl.webp);--f2:url(img/frames/marble-mid-xl.webp);--f3:url(img/frames/marble-bot-xl.webp)}
+.f-hephaestus{--f1:url(img/frames/hephaestus-top-xl.webp);--f2:url(img/frames/hephaestus-mid-xl.webp);--f3:url(img/frames/hephaestus-bot-xl.webp)}
+.f-thanatos{--f1:url(img/frames/thanatos-top-xl.webp);--f2:url(img/frames/thanatos-mid-xl.webp);--f3:url(img/frames/thanatos-bot-xl.webp)}
+.f-prometheus{--f1:url(img/frames/prometheus-top-xl.webp);--f2:url(img/frames/prometheus-mid-xl.webp);--f3:url(img/frames/prometheus-bot-xl.webp)}
+.f-hermes{--f1:url(img/frames/hermes-top-xl.webp);--f2:url(img/frames/hermes-mid-xl.webp);--f3:url(img/frames/hermes-bot-xl.webp)}
+.f-zeus{--f1:url(img/frames/zeus-top-xl.webp);--f2:url(img/frames/zeus-mid-xl.webp);--f3:url(img/frames/zeus-bot-xl.webp)}
+.f-hades{--f1:url(img/frames/hades-top-xl.webp);--f2:url(img/frames/hades-mid-xl.webp);--f3:url(img/frames/hades-bot-xl.webp)}
+.f-ares{--f1:url(img/frames/ares-top-xl.webp);--f2:url(img/frames/ares-mid-xl.webp);--f3:url(img/frames/ares-bot-xl.webp)}
+.f-poseidon{--f1:url(img/frames/poseidon-top-xl.webp);--f2:url(img/frames/poseidon-mid-xl.webp);--f3:url(img/frames/poseidon-bot-xl.webp)}
+}
